@@ -4,7 +4,7 @@ object Dependencies {
   object V {
     val zio       = "2.1.27"
     val zioParser = "0.1.13"
-    val magnolia  = "1.3.24"
+    val magnolia  = "1.4.0"
   }
 
   val zio        = "dev.zio"                      %% "zio"          % V.zio
